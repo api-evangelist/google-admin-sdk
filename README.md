@@ -1,4 +1,4 @@
-# Google Admin SDK (google-admin-sdk)
+# Google Admin SDK
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,61 +66,128 @@
 
 The Google Admin SDK provides a collection of RESTful APIs for managing Google Workspace organizations at scale. It includes the Directory API for managing users, groups, devices, and organizational units; the Reports API for auditing activity and usage; and the Data Transfer API for migrating data between users. These APIs enable programmatic integration with enterprise IT infrastructure.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/google-admin-sdk/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/google-admin-sdk/refs/heads/main/apis.yml)
+**Areas:** Administration · Devices · Directory · Enterprise · Google · Google Workspace · Group · User
 
-## Scope
+## Google Admin SDK on APIs.io
 
-- **Type:** Index
+Everything profiled for Google Admin SDK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/google-admin-sdk/](https://apis.io/providers/google-admin-sdk/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (1)
 
-- Administration
-- Devices
-- Directory
-- Enterprise
-- Google
-- Google Workspace
-- Groups
-- Users
+- [Google Admin SDK Admin API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-admin-api/) — The Admin API from Google Admin SDK — 11 operation(s) for admin.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-13
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Google Admin SDK Directory API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Admin SDK Directory API enables management of users, groups, devices, organizational units, roles, domains, and other directory resources in a Google Workspace domain.
+- [Google Admin Sdk Agentic Access](https://apis.io/agentic-access/google-admin-sdk/google-admin-sdk-agentic-access/)
 
-- **Human URL:** [https://developers.google.com/workspace/admin/directory/reference/rest](https://developers.google.com/workspace/admin/directory/reference/rest)
-- **Base URL:** `https://admin.googleapis.com`
+#### JSON-LD (1)
 
-#### Tags
+Linked-data contexts for the provider's vocabulary.
 
-- Administration
-- Devices
-- Directory
-- Groups
-- Users
+- [Json Ld Context](https://apis.io/jsonld/google-admin-sdk/json-ld/)
 
-#### Properties
+#### Collections (2)
 
-- [OpenAPI](openapi/openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/openapi.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/openapi.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/json-schema.yml) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/json-ld.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+Postman and Open Collection request collections.
 
-## Common Properties
+- [Google SDK Directory Admin API](https://apis.io/collections/google-admin-sdk/open-google-admin-sdk-admin-api/)
+- [Google Admin SDK Directory API](https://apis.io/collections/google-admin-sdk/open-openapi/)
 
-- [GitHub Organization](https://github.com/googleapis)
-- [Getting Started](https://developers.google.com/workspace/admin/overview)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Google Admin SDK — jsonschema rules](https://apis.io/rules/google-admin-sdk/google-admin-sdk-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Google Admin Sdk Domain Security](https://apis.io/security/google-admin-sdk/google-admin-sdk-domain-security/)
+- [Google Admin Sdk Vulnerability Disclosure](https://apis.io/security/google-admin-sdk/google-admin-sdk-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Google Admin Sdk Plans Pricing](https://apis.io/plans/google-admin-sdk/google-admin-sdk-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Google Admin Sdk Rate Limits](https://apis.io/rate-limits/google-admin-sdk/google-admin-sdk-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Google Admin Sdk Finops](https://apis.io/finops/google-admin-sdk/google-admin-sdk-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.google.com/)
+- [Getting started](https://developers.google.com/workspace/admin/overview)
 - [Pricing](https://workspace.google.com/pricing)
-- [JSON-LD](json-ld/json-ld.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+- [GitHub](https://github.com/googleapis)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 29.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 57.0 |
+| Contract governance | 9.8 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 18.4 |
+
+**Agent readiness 15.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/google-admin-sdk/](https://apis.io/providers/google-admin-sdk/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Google Admin SDK: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/google-admin-sdk/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
