@@ -72,9 +72,40 @@ The Google Admin SDK provides a collection of RESTful APIs for managing Google W
 
 Everything profiled for Google Admin SDK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/google-admin-sdk/](https://apis.io/providers/google-admin-sdk/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (32)
 
-- [Google Admin SDK Admin API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-admin-api/) — The Admin API from Google Admin SDK — 11 operation(s) for admin.
+- [Google Admin SDK Activities API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-activities-api/) — The Activities API from Google Admin SDK, for activities.
+- [Google Admin SDK Admin API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-admin-api/) — The Admin API from Google Admin SDK, for admin.
+- [Google Admin SDK Alerts API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-alerts-api/) — The Alerts API from Google Admin SDK, for alerts.
+- [Google Admin SDK Applications API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-applications-api/) — The Applications API from Google Admin SDK, for applications.
+- [Google Admin SDK Asps API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-asps-api/) — The Asps API from Google Admin SDK, for asps.
+- [Google Admin SDK Channels API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-channels-api/) — The Channels API from Google Admin SDK, for channels.
+- [Google Admin SDK Chromeosdevices API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-chromeosdevices-api/) — The Chromeosdevices API from Google Admin SDK, for chromeosdevices.
+- [Google Admin SDK Customer API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-customer-api/) — The Customer API from Google Admin SDK, for customer.
+- [Google Admin SDK Customers API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-customers-api/) — The Customers API from Google Admin SDK, for customers.
+- [Google Admin SDK Customer Usage Reports API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-customerusagereports-api/) — The CustomerUsageReports API from Google Admin SDK, for customerusagereports.
+- [Google Admin SDK Domain Aliases API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-domainaliases-api/) — The DomainAliases API from Google Admin SDK, for domainaliases.
+- [Google Admin SDK Domains API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-domains-api/) — The Domains API from Google Admin SDK, for domains.
+- [Google Admin SDK Entity Usage Reports API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-entityusagereports-api/) — The EntityUsageReports API from Google Admin SDK, for entityusagereports.
+- [Google Admin SDK Groups API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-groups-api/) — The Groups API from Google Admin SDK, for groups.
+- [Google Admin SDK License Assignments API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-licenseassignments-api/) — The LicenseAssignments API from Google Admin SDK, for licenseassignments.
+- [Google Admin SDK Members API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-members-api/) — The Members API from Google Admin SDK, for members.
+- [Google Admin SDK Mobiledevices API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-mobiledevices-api/) — The Mobiledevices API from Google Admin SDK, for mobiledevices.
+- [Google Admin SDK Orgunits API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-orgunits-api/) — The Orgunits API from Google Admin SDK, for orgunits.
+- [Google Admin SDK Privileges API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-privileges-api/) — The Privileges API from Google Admin SDK, for privileges.
+- [Google Admin SDK Resellernotify API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-resellernotify-api/) — The Resellernotify API from Google Admin SDK, for resellernotify.
+- [Google Admin SDK Resources API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-resources-api/) — The Resources API from Google Admin SDK, for resources.
+- [Google Admin SDK Roles API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-roles-api/) — The Roles API from Google Admin SDK, for roles.
+- [Google Admin SDK Schemas API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-schemas-api/) — The Schemas API from Google Admin SDK, for schemas.
+- [Google Admin SDK Subscriptions API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-subscriptions-api/) — The Subscriptions API from Google Admin SDK, for subscriptions.
+- [Google Admin SDK Tokens API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-tokens-api/) — The Tokens API from Google Admin SDK, for tokens.
+- [Google Admin SDK Transfers API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-transfers-api/) — The Transfers API from Google Admin SDK, for transfers.
+- [Google Admin SDK Two Step Verification API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-twostepverification-api/) — The TwoStepVerification API from Google Admin SDK, for twostepverification.
+- [Google Admin SDK Users API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-users-api/) — The Users API from Google Admin SDK, for users.
+- [Google Admin SDK User Usage Report API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-userusagereport-api/) — The UserUsageReport API from Google Admin SDK, for userusagereport.
+- [Google Admin SDK V1beta1 API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-v1beta1-api/) — The V1beta1 API from Google Admin SDK, for v1beta1.
+- [Google Admin SDK Verification Codes API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-verificationcodes-api/) — The VerificationCodes API from Google Admin SDK, for verificationcodes.
+- [Google Admin SDK Role Assignments API](https://apis.io/apis/google-admin-sdk/google-admin-sdk-role-assignments-api/) — The Role Assignments API from Google Admin SDK, for role assignments.
 
 ### Published properties
 
@@ -84,12 +115,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Google Admin Sdk Agentic Access](https://apis.io/agentic-access/google-admin-sdk/google-admin-sdk-agentic-access/)
+- [Google Admin SDK Agentic Access](https://apis.io/agentic-access/google-admin-sdk/google-admin-sdk-agentic-access/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Google Admin Sdk Context](https://apis.io/jsonld/google-admin-sdk/google-admin-sdk-context/)
 - [Json Ld Context](https://apis.io/jsonld/google-admin-sdk/json-ld/)
 
 #### Collections (2)
@@ -99,60 +131,82 @@ Postman and Open Collection request collections.
 - [Google SDK Directory Admin API](https://apis.io/collections/google-admin-sdk/open-google-admin-sdk-admin-api/)
 - [Google Admin SDK Directory API](https://apis.io/collections/google-admin-sdk/open-openapi/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Google Admin SDK Admin Api Certification Overlay](https://apis.io/overlays/google-admin-sdk/google-admin-sdk-admin-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Google Admin SDK — jsonschema rules](https://apis.io/rules/google-admin-sdk/google-admin-sdk-jsonschema-spectral-rules/)
+- [Google Admin SDK API Rules](https://apis.io/rules/google-admin-sdk/google-admin-sdk-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Google Admin Sdk Domain Security](https://apis.io/security/google-admin-sdk/google-admin-sdk-domain-security/)
-- [Google Admin Sdk Vulnerability Disclosure](https://apis.io/security/google-admin-sdk/google-admin-sdk-vulnerability-disclosure/)
+- [Google Admin SDK Authentication](https://apis.io/security/google-admin-sdk/google-admin-sdk-authentication/)
+- [Google Admin SDK Domain Security](https://apis.io/security/google-admin-sdk/google-admin-sdk-domain-security/)
+- [Google Admin SDK Vulnerability Disclosure](https://apis.io/security/google-admin-sdk/google-admin-sdk-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Google Admin SDK Scopes](https://apis.io/scopes/google-admin-sdk/google-admin-sdk-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Google Admin Sdk Plans Pricing](https://apis.io/plans/google-admin-sdk/google-admin-sdk-plans-pricing/)
+- [Google Admin SDK Plans Pricing](https://apis.io/plans/google-admin-sdk/google-admin-sdk-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Google Admin Sdk Rate Limits](https://apis.io/rate-limits/google-admin-sdk/google-admin-sdk-rate-limits/)
+- [Google Admin SDK Rate Limits](https://apis.io/rate-limits/google-admin-sdk/google-admin-sdk-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Google Admin Sdk Finops](https://apis.io/finops/google-admin-sdk/google-admin-sdk-finops/)
+- [Google Admin SDK Finops](https://apis.io/finops/google-admin-sdk/google-admin-sdk-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.google.com/)
+- [Website](https://developers.google.com/workspace/admin/overview)
+- [Documentation](https://developers.google.com/workspace/admin/overview)
 - [Getting started](https://developers.google.com/workspace/admin/overview)
+- [API reference](https://developers.google.com/workspace/admin/directory/reference/rest)
 - [Pricing](https://workspace.google.com/pricing)
+- [Support](https://support.google.com/?utm_source=about&utm_medium=referral&utm_campaign=footer-link)
+- [Changelog](https://developers.google.com/workspace/admin/release-notes)
+- [Security](https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://myaccount.google.com/intro/security)
+- [Terms of service](https://www.google.com/accounts/TOS)
+- [Privacy policy](https://policies.google.com/privacy?hl=en&fg=1)
 - [GitHub](https://github.com/googleapis)
+- [Status](https://www.google.com/appsstatus/dashboard/)
 
 ## API Evangelist rating
 
-**Kin Score 29.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 70.1** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 57.0 |
-| Contract governance | 9.8 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Discoverability | 89.3 |
+| Contract quality | 76.6 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 69.0 |
+| Access clarity | 61.7 |
 
-**Agent readiness 15.4** — agent-aware
+**Agent readiness 36.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,23 +214,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
-| Rate Limit Signal | derived (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/google-admin-sdk/](https://apis.io/providers/google-admin-sdk/).
 
